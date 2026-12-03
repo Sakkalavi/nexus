@@ -1,0 +1,7 @@
+services:
+  grafana:
+    image: grafana/grafana
+    container_name: grafana_for_nexus
+    restart: unless-stopped
+    ports:
+      - '3001:3000'
